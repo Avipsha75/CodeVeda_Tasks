@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFinder</title>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <span>💊</span>
+            <h2>MediFinder</h2>
+        </div>
+        
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#medicines">Medicines</a></li>
+            <li><a href="#pharmacies">Pharmacies</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Welcome to <span>MediFinder</span></h1>
+        <p>Find medicines and pharmacies near you with ease.</p>
+        
+        <div class="search-box">
+            <input type="text" placeholder="Search medicines..." id="searchInput">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+        
+        <div class="quick-links">
+            <a href="#medicines">💊 Medicines</a>
+            <a href="#pharmacies">🏪 Pharmacies</a>
+            <a href="#about">ℹ️ About</a>
+        </div>
+    </div>
+</section>
+
+<section id="medicines" class="section">
+    <h2>Popular Medicines</h2>
+    <div class="card-grid">
+        <div class="card">
+            <span class="icon">💊</span>
+            <h3>Paracetamol</h3>
+            <p>600mg Tablet</p>
+            <button class="add-btn">+ Add</button>
+        </div>
+        
+        <div class="card">
+            <span class="icon">🍊</span>
+            <h3>Vitamin C</h3>
+            <p>600mg Tablet</p>
+            <button class="add-btn">+ Add</button>
+        </div>
+        
+        <div class="card">
+            <span class="icon">💊</span>
+            <h3>Ibuprofen</h3>
+            <p>400mg Tablet</p>
+            <button class="add-btn">+ Add</button>
+        </div>
+    </div>
+</section>
+
+<section id="pharmacies" class="section alt-bg">
+    <h2>Nearby Pharmacies</h2>
+    <div class="pharmacy-list">
+        <div class="pharmacy-item">
+            <div class="pharmacy-icon">🏪</div>
+            <div class="pharmacy-details">
+                <h3>City Pharmacy</h3>
+                <p>📍 0.4 km away</p>
+                <p>📞 123 Main Street, Kathmandu</p>
+                <p>🕐 Open 24 hrs</p>
+            </div>
+            <button class="dir-btn">Directions</button>
+        </div>
+        
+        <div class="pharmacy-item">
+            <div class="pharmacy-icon">🏪</div>
+            <div class="pharmacy-details">
+                <h3>HealthCare Pharmacy</h3>
+                <p>📍 0.7 km away</p>
+                <p>📞 456 New Road, Kathmandu</p>
+                <p>🕐 8:00 AM - 10:00 PM</p>
+            </div>
+            <button class="dir-btn">Directions</button>
+        </div>
+    </div>
+</section>
+
+<div class="offer-banner">
+    <div>
+        <span>🎉 Special Offer</span>
+        <h3>Get 20% off on medicines!</h3>
+    </div>
+    <button class="offer-btn">Claim Now</button>
+</div>
+
+<section id="about" class="section">
+    <h2>About MediFinder</h2>
+    <p>
+        MediFinder helps you find medicines and nearby pharmacies quickly and easily.
+        Making healthcare accessible for everyone.
+    </p>
+    <div class="about-stats">
+        <div>
+            <h3>500+</h3>
+            <p>Medicines</p>
+        </div>
+        <div>
+            <h3>100+</h3>
+            <p>Pharmacies</p>
+        </div>
+        <div>
+            <h3>10K+</h3>
+            <p>Users</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>💊 MediFinder</p>
+    <p>📧 contact@medifinder.com</p>
+    <p>© 2026 MediFinder. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
