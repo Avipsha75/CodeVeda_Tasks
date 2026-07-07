@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFinder - Admin Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-brand">
+            <i class="fas fa-pills"></i>
+            <span>MediFinder</span>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="active">
+                <a href="#">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-pills"></i>
+                    <span>Medicines</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-store"></i>
+                    <span>Pharmacies</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-users"></i>
+                    <span>Users</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <h5 class="page-title">Dashboard</h5>
+
+                <div class="d-flex align-items-center gap-3">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search..." class="form-control">
+                    </div>
+                    <i class="fas fa-bell fa-lg text-muted"></i>
+                    <div class="profile">
+                        <img src="https://ui-avatars.com/api/?name=Avipsha+Shrestha&background=2E8B57&color=fff" alt="Profile">
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row stats-row">
+            <div class="col-xl-3 col-md-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>1,245</h3>
+                        <p>Medicines</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>86</h3>
+                        <p>Pharmacies</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>2,847</h3>
+                        <p>Users</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 mb-4">
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>$12,450</h3>
+                        <p>Revenue</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Recent Medicines Table -->
+            <div class="col-lg-8 mb-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5><i class="fas fa-pills"></i> Recent Medicines</h5>
+                        <a href="#" class="btn btn-sm btn-outline-success">View All</a>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Medicine</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="medicine-name">Paracetamol</span></td>
+                                    <td>Pain Relief</td>
+                                    <td>$5.99</td>
+                                    <td><span class="badge bg-success">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="medicine-name">Vitamin C</span></td>
+                                    <td>Supplements</td>
+                                    <td>$12.50</td>
+                                    <td><span class="badge bg-success">In Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="medicine-name">Ibuprofen</span></td>
+                                    <td>Pain Relief</td>
+                                    <td>$7.25</td>
+                                    <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="medicine-name">Amoxicillin</span></td>
+                                    <td>Antibiotics</td>
+                                    <td>$15.00</td>
+                                    <td><span class="badge bg-danger">Out of Stock</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 mb-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5><i class="fas fa-chart-pie"></i> Sales Overview</h5>
+                    </div>
+                    <div class="card-body text-center">
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-simple"></i>
+                            <p>Sales Chart</p>
+                            <div class="chart-bars">
+                                <div class="bar" style="height: 60px;">Mon</div>
+                                <div class="bar" style="height: 80px;">Tue</div>
+                                <div class="bar" style="height: 40px;">Wed</div>
+                                <div class="bar" style="height: 90px;">Thu</div>
+                                <div class="bar" style="height: 70px;">Fri</div>
+                                <div class="bar" style="height: 100px;">Sat</div>
+                                <div class="bar" style="height: 50px;">Sun</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-3">
+                    <div class="card-body">
+                        <h5><i class="fas fa-bolt"></i> Quick Actions</h5>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-success"><i class="fas fa-plus"></i> Add Medicine</button>
+                            <button class="btn btn-outline-success"><i class="fas fa-store"></i> Add Pharmacy</button>
+                            <button class="btn btn-outline-secondary"><i class="fas fa-file-export"></i> Generate Report</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 MediFinder. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+</body>
+</html>
